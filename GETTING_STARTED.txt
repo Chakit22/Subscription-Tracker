@@ -1,0 +1,154 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║              📧 GMAIL SUBSCRIPTION MONITOR 📱                         ║
+║                                                                       ║
+║  Automatically track your subscriptions and get Telegram alerts!     ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 🚀 QUICK START (5 minutes)                                           │
+└───────────────────────────────────────────────────────────────────────┘
+
+  Step 1: Install dependencies
+    $ npm install
+
+  Step 2: Build the project
+    $ npm run build
+
+  Step 3: Set up OAuth2 (interactive wizard)
+    $ npm run setup
+
+  Step 4: Create .env file
+    $ cp .env.example .env
+    (Then fill in your credentials from Step 3)
+
+  Step 5: Test everything works
+    $ npm test
+
+  Step 6: Start monitoring!
+    $ npm start
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 📚 DOCUMENTATION                                                      │
+└───────────────────────────────────────────────────────────────────────┘
+
+  📖 DOCS.md              ← START HERE! Complete documentation index
+  🚀 QUICKSTART.md        ← Step-by-step setup guide
+  📱 EXAMPLES.md          ← See example outputs
+  📖 README.md            ← Full technical documentation
+  🏗️  ARCHITECTURE.md     ← System design & architecture
+  📊 PROJECT_SUMMARY.md   ← Project overview
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 🛠️  USEFUL COMMANDS                                                   │
+└───────────────────────────────────────────────────────────────────────┘
+
+  npm install              Install dependencies
+  npm run build           Build TypeScript → JavaScript
+  npm run setup           OAuth2 setup wizard
+  npm test                Run test suite
+  npm start               Start monitoring (production)
+  npm run dev             Start monitoring (development)
+  ./validate-setup.sh     Validate your setup
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 📋 REQUIREMENTS                                                       │
+└───────────────────────────────────────────────────────────────────────┘
+
+  ✅ Node.js 16+ installed
+  ✅ Google Cloud project with Gmail API enabled
+  ✅ OAuth2 credentials (Desktop app)
+  ✅ Telegram bot token
+  ✅ Telegram chat ID
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ ✨ FEATURES                                                           │
+└───────────────────────────────────────────────────────────────────────┘
+
+  🔐 Secure OAuth2 Gmail access
+  🔍 Smart subscription email detection
+  💰 Automatic amount extraction (AUD)
+  📅 Billing cycle tracking
+  📱 Telegram notifications
+  ⏰ Automated scheduling (cron)
+  🛡️  Comprehensive error handling
+  📊 Monthly cost estimates
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 🎯 WHAT IT DOES                                                       │
+└───────────────────────────────────────────────────────────────────────┘
+
+  1. Connects to your Gmail account (read-only)
+  2. Searches for subscription emails
+  3. Extracts merchant, amount, billing cycle, next payment date
+  4. Sends you a summary via Telegram
+  5. Runs automatically on a schedule (every 3 days by default)
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 📱 EXAMPLE OUTPUT                                                     │
+└───────────────────────────────────────────────────────────────────────┘
+
+  Telegram message you'll receive:
+
+    🔔 Subscription Report
+
+    Found 15 subscription(s)
+    💰 Estimated monthly cost: AUD $230.62
+
+    1. Netflix
+       💵 Amount: AUD $15.99
+       📅 Cycle: Monthly
+       🗓 Next payment: 01/03/2026
+
+    2. Spotify
+       💵 Amount: AUD $11.99
+       📅 Cycle: Monthly
+       ...
+
+  See EXAMPLES.md for full example output!
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 🆘 NEED HELP?                                                         │
+└───────────────────────────────────────────────────────────────────────┘
+
+  1. Read DOCS.md for documentation index
+  2. Check EXAMPLES.md for common scenarios
+  3. Run ./validate-setup.sh to check your setup
+  4. See README.md troubleshooting section
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 🔒 SECURITY                                                           │
+└───────────────────────────────────────────────────────────────────────┘
+
+  ✅ Read-only Gmail access
+  ✅ OAuth2 authentication (no passwords)
+  ✅ Environment variables for secrets
+  ✅ No data sent to third parties
+  ✅ All communications over HTTPS
+
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ 💡 PRO TIPS                                                           │
+└───────────────────────────────────────────────────────────────────────┘
+
+  • Run ./validate-setup.sh before starting
+  • Use 'npm test' to verify everything works
+  • Check EXAMPLES.md to see what to expect
+  • Start with 'npm run dev' for development
+  • Use PM2 for production deployment
+
+
+═══════════════════════════════════════════════════════════════════════
+
+  Ready to start? → Open DOCS.md or run: npm install
+
+═══════════════════════════════════════════════════════════════════════
